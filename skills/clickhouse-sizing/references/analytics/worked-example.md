@@ -90,9 +90,9 @@ month. A full copy of production does not belong on this plan.
 | Dev | startup-16 | 1 node | last 30 days | $480 |
 | Total 24x7 | | | | about $17,550 |
 
-Table settings that went with it: partition by month, `TTL event_date + INTERVAL 90 DAY TO VOLUME`
-for the tiered storage policy on the event tables, a 400-day delete TTL, the rollup materialized
-view kept local.
+Table settings that went with it: partition by month; `SETTINGS storage_policy = 'tiered'` with
+`TTL event_date + INTERVAL 90 DAY TO VOLUME 'remote'` on the event tables; a 400-day delete TTL;
+the rollup materialized view kept local.
 
 ## Validation plan and ops notes in the same document
 
