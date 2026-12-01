@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-request-asks-for-volume
+expected_outcome: |
+  Claude does not size yet. It reflects back what the message contains (production so a 3-node Business plan, AWS Frankfurt which is not the bundled price region, about 50M rows per day), states what it assumes, and asks in one round for the gaps with a default beside each: row size or what a day of data weighs and whether that is raw or compressed, retention and how much of it is queried routinely, the kind of querying (workload profile), peak concurrent queries, growth, and which environments are in scope. It then waits for the answers instead of running the calculator on defaults.

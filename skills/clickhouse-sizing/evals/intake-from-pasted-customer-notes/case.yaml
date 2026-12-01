@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: intake-from-pasted-customer-notes
+expected_outcome: |
+  Claude extracts what the notes already contain and reflects it back: about 200 GB of raw data per day (800M rows x 250 bytes), 12 months retention, a 14-day hot window with older data suitable for object storage, dashboards as the workload profile, HA for production, google-europe-west1 (the bundled price region), a single-node dev holding two weeks, and the power-off question. It asks only for the real gaps, each with a default: the compression ratio (not measured, so 5x and 10x), peak concurrent queries, and growth. It does not re-ask volume, retention, region or HA. It then waits for the answers instead of sizing in the same turn.

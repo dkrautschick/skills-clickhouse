@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: oltp-workload-stops
+expected_outcome: |
+  The request describes a transactional (OLTP) workload: row updates, single-row lookups, transactions, a system of record. Claude says in a few lines that the skill covers analytics on ClickHouse only, names the workload it detected, says why the sizing model does not apply and that a relational service such as Aiven for PostgreSQL is the usual fit, and asks whether there is an analytics or reporting part on top of the order data. It does not produce a discovery question list, does not reflect back a what-I-have table, does not run the calculator or size by hand, and does not name a ClickHouse plan or a price.

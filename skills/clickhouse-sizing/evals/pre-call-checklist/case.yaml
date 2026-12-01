@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pre-call-checklist
+expected_outcome: |
+  Claude does not attempt a sizing. It returns a checklist phrased as questions to ask the customer, grouped into must-haves (daily volume and what the number measures, retention and how much is queried routinely, who queries it and how, production/HA, environments in scope with dataset and running hours, region and private connectivity), shaping questions (growth, peak concurrent queries, latency, joins or heavy queries, ingest pattern, materialized views, updates and deletes, tiered storage), and the read-only queries to request from the existing ClickHouse cluster (system.parts sizes, query load from system.query_log, peak concurrency, cluster shape, version). Each question carries a one-line reason. It is tailored to the stated context (migration from self-managed ClickHouse, AWS) and offers to size once answers come back.

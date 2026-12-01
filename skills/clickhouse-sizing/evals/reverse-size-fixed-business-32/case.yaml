@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reverse-size-fixed-business-32
+expected_outcome: |
+  Claude runs the calculator for the fixed plan (2,400 GB compressed, 180 days, about 13.3 GB per day) and gives a per-profile verdict for business-32 (3 x 32 GB / 8 vCPU): the dashboards profile at 1:50 wants 48 GB of RAM for the full dataset, 150% of the node, so keeping everything on local disk does not fit; at 1:50 about 1,600 GB or roughly 120 days can stay hot; the ad hoc profile (1:100, 24 GB, 75%) and the archive profile fit as is. It concludes that the customer keeps about 120 days or fewer on local disk and moves the older data (about 60 days, roughly 800 GB) to tiered object storage, or moves to business-64 to keep everything local. It gives the local disk per node and the monthly price split into plan and storage, names the google-europe-west1 reference and its date, and repeats the storage billing assumptions. It does not stop to ask questions before answering.
